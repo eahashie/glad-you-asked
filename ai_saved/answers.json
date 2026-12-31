@@ -1,11 +1,15 @@
 {
- "df868cc9dfbf4f63": {
+ "3a2f120c9a535db2": {
   "reply": {
    "found": true,
-   "answer": "A new server is ready in about 90 seconds after two consecutive checks above 70% capacity.",
+   "answer": "When servers pass 70% capacity for two consecutive 30-second checks, a new server is ready in about 90 seconds.",
    "doc": "traffic-spikes"
   },
   "sections": [
+   [
+    "traffic-spikes",
+    "Planned busy days"
+   ],
    [
     "traffic-spikes",
     "How it works"
@@ -16,56 +20,116 @@
    ],
    [
     "traffic-spikes",
-    "Planned busy days"
+    "Limits"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
+    "pricing-2026",
+    "Hosting plans"
+   ],
+   [
+    "pricing-2026",
+    "Pricing (2026)"
+   ],
+   [
+    "pricing-2026",
+    "Add-ons"
+   ],
+   [
+    "pricing-2026",
+    "Discounts"
    ]
   ]
  },
- "c2fd40c3a68b3a3e": {
+ "0f16b0a230e29f0b": {
   "reply": {
    "found": true,
-   "answer": "Please provide the name and version so I can send it to our solutions team.",
+   "answer": "Please provide the name and version of your system so I can send it to our solutions team for review.",
    "doc": "integrations"
   },
   "sections": [
-   [
-    "integrations",
-    "Operating systems"
-   ],
    [
     "integrations",
     "Containers"
    ],
    [
     "integrations",
+    "Operating systems"
+   ],
+   [
+    "integrations",
     "Does not work with us"
+   ],
+   [
+    "integrations",
+    "Works with us"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
    ]
   ]
  },
- "d657fd0e8e9968ab": {
+ "fc6cc6c5c2c50b14": {
   "reply": {
-   "found": true,
-   "answer": "Moving to Northbay is free for annual contracts under 500 GB, otherwise it costs $2,500.",
-   "doc": "moving-to-northbay"
+   "found": false,
+   "answer": "",
+   "doc": ""
   },
   "sections": [
    [
-    "questions-to-ask",
-    "Cost of the problem"
+    "pricing-2026",
+    "Hosting plans"
+   ],
+   [
+    "pricing-2026",
+    "Add-ons"
+   ],
+   [
+    "pricing-2026",
+    "Discounts"
+   ],
+   [
+    "pricing-2026",
+    "Pricing (2026)"
    ],
    [
     "common-pushback",
     "\"You're too expensive\""
    ],
    [
-    "moving-to-northbay",
-    "Cost"
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ]
   ]
  },
- "e9352e032b68cf48": {
+ "92c02a78494e49ab": {
   "reply": {
    "found": true,
-   "answer": "Yes, we have a SOC 2 Type II report available upon signing an NDA.",
+   "answer": "Yes, we have a SOC 2 Type II report from August 2026 that we can share after you sign an NDA.",
    "doc": "security-overview"
   },
   "sections": [
@@ -78,12 +142,24 @@
     "Certifications"
    ],
    [
-    "sales-faq-2024",
-    "Sales FAQ"
+    "security-overview",
+    "How we protect data"
+   ],
+   [
+    "security-overview",
+    "HIPAA"
+   ],
+   [
+    "security-overview",
+    "If there is a breach"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
    ]
   ]
  },
- "258019b601879e18": {
+ "f943ae9e192a7262": {
   "reply": {
    "found": true,
    "answer": "We do not sign BAAs, so you should not store patient health information with us.",
@@ -95,25 +171,121 @@
     "HIPAA"
    ],
    [
-    "outage-july-2026",
-    "Outage review: July 16, 2026"
+    "security-overview",
+    "Certifications"
+   ],
+   [
+    "security-overview",
+    "How we protect data"
+   ],
+   [
+    "security-overview",
+    "If there is a breach"
+   ],
+   [
+    "company-overview",
+    "Who we are not a good fit for"
+   ],
+   [
+    "company-overview",
+    "What we do"
+   ],
+   [
+    "company-overview",
+    "What we sell"
+   ],
+   [
+    "company-overview",
+    "Quick facts"
+   ],
+   [
+    "story-ledgerly",
+    "Customer story: Ledgerly"
    ],
    [
     "data-location",
     "Who can see it"
+   ],
+   [
+    "data-location",
+    "Where customer data is stored"
+   ],
+   [
+    "data-location",
+    "Regions"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ],
+   [
+    "vs-stratus-nine",
+    "Where they win"
+   ],
+   [
+    "vs-stratus-nine",
+    "How we compare to Stratus Nine"
+   ],
+   [
+    "vs-stratus-nine",
+    "Where we win"
+   ],
+   [
+    "vs-stratus-nine",
+    "What to say"
    ]
   ]
  },
- "b61152b99d3c9624": {
+ "202bcc1c2983a9c1": {
   "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
+   "found": true,
+   "answer": "That is something we hear a lot, and I can connect you with our product team to discuss it further.",
+   "doc": "roadmap"
   },
   "sections": [
    [
-    "questions-to-ask",
-    "Problem"
+    "roadmap",
+    "Product roadmap"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ],
+   [
+    "data-location",
+    "Where customer data is stored"
+   ],
+   [
+    "data-location",
+    "Regions"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ],
+   [
+    "data-location",
+    "Who can see it"
+   ],
+   [
+    "security-overview",
+    "HIPAA"
+   ],
+   [
+    "security-overview",
+    "Certifications"
+   ],
+   [
+    "security-overview",
+    "How we protect data"
+   ],
+   [
+    "security-overview",
+    "If there is a breach"
    ],
    [
     "outage-july-2026",
@@ -122,13 +294,25 @@
    [
     "contract-terms",
     "Contract length"
+   ],
+   [
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "contract-terms",
+    "Trials"
    ]
   ]
  },
- "9c286fb708c0daf9": {
+ "e87940635b0b85a7": {
   "reply": {
    "found": true,
-   "answer": "Yes, it works with Okta for single sign-on on Growth and Scale plans.",
+   "answer": "Yes, we support Okta for single sign-on on our Growth and Scale plans.",
    "doc": "integrations"
   },
   "sections": [
@@ -141,78 +325,254 @@
     "Does not work with us"
    ],
    [
-    "traffic-spikes",
-    "How scaling works during traffic spikes"
+    "integrations",
+    "Operating systems"
+   ],
+   [
+    "integrations",
+    "Containers"
+   ],
+   [
+    "security-overview",
+    "HIPAA"
+   ],
+   [
+    "security-overview",
+    "Certifications"
+   ],
+   [
+    "security-overview",
+    "How we protect data"
+   ],
+   [
+    "security-overview",
+    "If there is a breach"
+   ],
+   [
+    "roadmap",
+    "Product roadmap"
+   ],
+   [
+    "company-overview",
+    "Who we are not a good fit for"
+   ],
+   [
+    "company-overview",
+    "What we do"
+   ],
+   [
+    "company-overview",
+    "What we sell"
+   ],
+   [
+    "company-overview",
+    "Quick facts"
    ]
   ]
  },
- "6de609992659775d": {
+ "c06c59e58a508fcf": {
   "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
+   "found": true,
+   "answer": "Our Plus and Premier support plans provide 24/7 support via email, chat, and phone.",
+   "doc": "support-plans"
   },
   "sections": [
    [
-    "questions-to-ask",
-    "Cost of the problem"
+    "vs-bluepeak",
+    "What to say"
    ],
    [
-    "questions-to-ask",
-    "Problem"
+    "vs-bluepeak",
+    "How we compare to Bluepeak Hosting"
    ],
    [
-    "questions-to-ask",
-    "Setup"
+    "vs-bluepeak",
+    "Where we win"
+   ],
+   [
+    "vs-bluepeak",
+    "Where they win"
+   ],
+   [
+    "support-plans",
+    "Support plans"
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
    ]
   ]
  },
- "f5ab61ae3bdddc77": {
+ "386a31f63212d1fb": {
   "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
+   "found": true,
+   "answer": "Plus and Premier support plans offer 24/7 coverage, and moving to Northbay typically takes 4 to 6 weeks.",
+   "doc": "support-plans"
   },
   "sections": [
-   [
-    "questions-to-ask",
-    "Setup"
-   ],
-   [
-    "questions-to-ask",
-    "Cost of the problem"
-   ],
-   [
-    "backup-and-recovery",
-    "How long a restore takes"
-   ]
-  ]
- },
- "40b0e12af7e50029": {
-  "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
-  },
-  "sections": [
-   [
-    "backup-and-recovery",
-    "How long a restore takes"
-   ],
    [
     "moving-to-northbay",
     "Steps"
    ],
    [
-    "data-location",
-    "Changing regions"
+    "moving-to-northbay",
+    "Moving to Northbay from another host"
+   ],
+   [
+    "moving-to-northbay",
+    "Cost"
+   ],
+   [
+    "moving-to-northbay",
+    "Holiday freeze"
+   ],
+   [
+    "moving-to-northbay",
+    "What we need from them"
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "support-plans",
+    "Support plans"
+   ],
+   [
+    "vs-bluepeak",
+    "What to say"
+   ],
+   [
+    "vs-bluepeak",
+    "How we compare to Bluepeak Hosting"
+   ],
+   [
+    "vs-bluepeak",
+    "Where we win"
+   ],
+   [
+    "vs-bluepeak",
+    "Where they win"
    ]
   ]
  },
- "9e3d023c3a25fd80": {
+ "732508d1b7fb1482": {
   "reply": {
    "found": true,
-   "answer": "Yes, there was a 47-minute network outage in Toronto in July; no data was lost.",
+   "answer": "Moving takes 4 to 6 weeks. It is free for annual contracts with 500 GB or less, otherwise it costs $2,500.",
+   "doc": "moving-to-northbay"
+  },
+  "sections": [
+   [
+    "moving-to-northbay",
+    "Steps"
+   ],
+   [
+    "moving-to-northbay",
+    "Moving to Northbay from another host"
+   ],
+   [
+    "moving-to-northbay",
+    "Cost"
+   ],
+   [
+    "moving-to-northbay",
+    "Holiday freeze"
+   ],
+   [
+    "moving-to-northbay",
+    "What we need from them"
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
+   ],
+   [
+    "support-plans",
+    "Support plans"
+   ]
+  ]
+ },
+ "9b57778170791f9e": {
+  "reply": {
+   "found": true,
+   "answer": "There was a 47-minute network outage in Toronto in July; no data was lost, and we have since updated our network update procedures.",
    "doc": "outage-july-2026"
   },
   "sections": [
@@ -225,42 +585,154 @@
     "\"What if you go down?\""
    ],
    [
-    "uptime-promise",
-    "What does not count"
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "contract-terms",
+    "Contract length"
+   ],
+   [
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "contract-terms",
+    "Trials"
+   ],
+   [
+    "support-plans",
+    "Support plans"
    ]
   ]
  },
- "a205bbab949abdef": {
+ "9fe7d2692857a712": {
   "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
+   "found": true,
+   "answer": "Yes, we offer a 14-day trial of the Growth plan with no credit card needed.",
+   "doc": "contract-terms"
   },
   "sections": [
    [
-    "questions-to-ask",
-    "Decision"
+    "contract-terms",
+    "Trials"
    ],
    [
-    "questions-to-ask",
-    "Problem"
+    "contract-terms",
+    "Contract length"
    ],
    [
-    "questions-to-ask",
-    "Setup"
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "outage-july-2026",
+    "Outage review: July 16, 2026"
+   ],
+   [
+    "vs-bluepeak",
+    "What to say"
+   ],
+   [
+    "vs-bluepeak",
+    "How we compare to Bluepeak Hosting"
+   ],
+   [
+    "vs-bluepeak",
+    "Where we win"
+   ],
+   [
+    "vs-bluepeak",
+    "Where they win"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ]
   ]
  },
- "93674b8d1ed11cec": {
+ "75b19cd89519d2eb": {
   "reply": {
-   "found": false,
-   "answer": "",
-   "doc": ""
+   "found": true,
+   "answer": "Setting up a private Northbay Connect line takes 3 to 5 weeks because a carrier must install the line.",
+   "doc": "networking"
   },
   "sections": [
    [
-    "backup-and-recovery",
-    "How long a restore takes"
+    "networking",
+    "Northbay Connect"
+   ],
+   [
+    "networking",
+    "Which one to suggest"
+   ],
+   [
+    "networking",
+    "VPN"
+   ],
+   [
+    "networking",
+    "Private connections and VPN"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ],
+   [
+    "data-location",
+    "Where customer data is stored"
    ],
    [
     "data-location",
@@ -268,36 +740,80 @@
    ],
    [
     "data-location",
-    "Backups"
-   ]
-  ]
- },
- "af255bbdacd95196": {
-  "reply": {
-   "found": true,
-   "answer": "Backup is an add-on and not included with any hosting plan.",
-   "doc": "backup-and-recovery"
-  },
-  "sections": [
+    "Who can see it"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
    [
     "backup-and-recovery",
     "Backup and recovery"
    ],
    [
-    "outage-july-2026",
-    "Outage review: July 16, 2026"
+    "backup-and-recovery",
+    "Testing"
    ],
    [
-    "story-cedar-books",
-    "Customer story: Cedar Books"
+    "backup-and-recovery",
+    "Common question"
    ]
   ]
  },
- "861051a1e0ea8dd5": {
+ "cdc86ca4e10b94b0": {
   "reply": {
    "found": true,
-   "answer": "You can receive a 15% discount by paying for a full year up front.",
-   "doc": "pricing-2025"
+   "answer": "Backup is an add-on and is not included with any hosting plan.",
+   "doc": "backup-and-recovery"
+  },
+  "sections": [
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ],
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "integrations",
+    "Does not work with us"
+   ],
+   [
+    "integrations",
+    "Works with us"
+   ],
+   [
+    "integrations",
+    "Operating systems"
+   ],
+   [
+    "integrations",
+    "Containers"
+   ]
+  ]
+ },
+ "5b29ccecf241b247": {
+  "reply": {
+   "found": true,
+   "answer": "You can receive a 12% discount on hosting plans by paying for the full year upfront.",
+   "doc": "pricing-2026"
   },
   "sections": [
    [
@@ -305,16 +821,60 @@
     "Who approves what"
    ],
    [
-    "pricing-2025",
+    "contract-terms",
+    "Contract length"
+   ],
+   [
+    "contract-terms",
+    "Trials"
+   ],
+   [
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "pricing-2026",
     "Discounts"
    ],
    [
-    "questions-to-ask",
-    "Decision"
+    "pricing-2026",
+    "Pricing (2026)"
+   ],
+   [
+    "pricing-2026",
+    "Hosting plans"
+   ],
+   [
+    "pricing-2026",
+    "Add-ons"
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ]
   ]
  },
- "4f3e5d3d2c28ce78": {
+ "58368c5ca36a5c6c": {
   "reply": {
    "found": false,
    "answer": "",
@@ -322,23 +882,51 @@
   },
   "sections": [
    [
+    "contract-terms",
+    "Contract length"
+   ],
+   [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "contract-terms",
+    "Trials"
+   ],
+   [
     "common-pushback",
     "\"Moving sounds painful\""
    ],
    [
-    "company-overview",
-    "Who we are not a good fit for"
+    "common-pushback",
+    "\"We need to think about it\""
    ],
    [
     "common-pushback",
-    "\"We need to think about it\""
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ]
   ]
  },
- "2920602cb715c6a1": {
+ "5449519f84c2bf1f": {
   "reply": {
    "found": true,
-   "answer": "Yes, you can schedule extra servers five business days in advance so they are already running.",
+   "answer": "You can schedule extra servers ahead of time for busy days, provided you give us 5 business days notice.",
    "doc": "traffic-spikes"
   },
   "sections": [
@@ -347,61 +935,185 @@
     "Planned busy days"
    ],
    [
-    "questions-to-ask",
-    "Setup"
+    "traffic-spikes",
+    "How it works"
+   ],
+   [
+    "traffic-spikes",
+    "How scaling works during traffic spikes"
+   ],
+   [
+    "traffic-spikes",
+    "Limits"
    ],
    [
     "common-pushback",
     "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
    ]
   ]
  },
- "9903409e2e84c9ca": {
+ "c35856b6bd17b9a8": {
   "reply": {
    "found": true,
-   "answer": "We have SOC 2 Type II certification; the latest report is from August 2026.",
-   "doc": "security-overview"
+   "answer": "No, backup is an add-on and is not included with any hosting plan.",
+   "doc": "backup-and-recovery"
   },
   "sections": [
    [
-    "security-overview",
-    "Certifications"
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ],
+   [
+    "data-location",
+    "Where customer data is stored"
+   ],
+   [
+    "data-location",
+    "Regions"
+   ],
+   [
+    "data-location",
+    "Who can see it"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ],
+   [
+    "support-plans",
+    "Support plans"
+   ]
+  ]
+ },
+ "ebd4a8f742404d85": {
+  "reply": {
+   "found": true,
+   "answer": "The Growth plan is $1,800 per month, and 800 GB of backups at $0.06 per GB adds $48, totaling $1,848 per month.",
+   "doc": "pricing-2026"
+  },
+  "sections": [
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ],
+   [
+    "data-location",
+    "Where customer data is stored"
+   ],
+   [
+    "data-location",
+    "Regions"
+   ],
+   [
+    "data-location",
+    "Who can see it"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ],
+   [
+    "pricing-2026",
+    "Add-ons"
    ],
    [
     "pricing-2026",
     "Pricing (2026)"
    ],
    [
-    "sales-faq-2024",
-    "Sales FAQ"
-   ]
-  ]
- },
- "ffa05e20aa312dde": {
-  "reply": {
-   "found": true,
-   "answer": "The Growth plan is $1,500 plus $48 for 800 GB of backups, totaling $1,548 per month.",
-   "doc": "pricing-2026"
-  },
-  "sections": [
-   [
-    "pricing-2025",
-    "Add-ons"
-   ],
-   [
-    "pricing-2025",
+    "pricing-2026",
     "Hosting plans"
    ],
    [
     "pricing-2026",
-    "Add-ons"
+    "Discounts"
    ]
   ]
  },
- "90f43693a64139da": {
+ "bf71b76c27831113": {
   "reply": {
    "found": true,
-   "answer": "Restores take up to 4 hours for 1 TB or less, with larger restores quoted case by case.",
+   "answer": "Restores for 1 TB or less take up to 4 hours, while larger restores are quoted on a case-by-case basis.",
    "doc": "backup-and-recovery"
   },
   "sections": [
@@ -410,16 +1122,44 @@
     "How long a restore takes"
    ],
    [
-    "company-overview",
-    "What we sell"
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ],
+   [
+    "backup-and-recovery",
+    "Common question"
    ],
    [
     "story-pinewood-shoes",
     "Customer story: Pinewood Shoes"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ],
+   [
+    "company-overview",
+    "What we sell"
+   ],
+   [
+    "company-overview",
+    "What we do"
+   ],
+   [
+    "company-overview",
+    "Who we are not a good fit for"
+   ],
+   [
+    "company-overview",
+    "Quick facts"
    ]
   ]
  },
- "5a00784309b9de2a": {
+ "31de907a50b6b521": {
   "reply": {
    "found": false,
    "answer": "",
@@ -427,65 +1167,201 @@
   },
   "sections": [
    [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
     "company-overview",
     "What we sell"
+   ],
+   [
+    "company-overview",
+    "What we do"
+   ],
+   [
+    "company-overview",
+    "Who we are not a good fit for"
+   ],
+   [
+    "company-overview",
+    "Quick facts"
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "roadmap",
+    "Product roadmap"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ]
+  ]
+ },
+ "5cf69d90e9ce090c": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ],
    [
     "story-pinewood-shoes",
     "Customer story: Pinewood Shoes"
    ],
    [
+    "moving-to-northbay",
+    "Steps"
+   ],
+   [
+    "moving-to-northbay",
+    "Moving to Northbay from another host"
+   ],
+   [
+    "moving-to-northbay",
+    "Cost"
+   ],
+   [
+    "moving-to-northbay",
+    "Holiday freeze"
+   ],
+   [
+    "moving-to-northbay",
+    "What we need from them"
+   ],
+   [
+    "vs-stratus-nine",
+    "Where we win"
+   ],
+   [
+    "vs-stratus-nine",
+    "How we compare to Stratus Nine"
+   ],
+   [
+    "vs-stratus-nine",
+    "Where they win"
+   ],
+   [
+    "vs-stratus-nine",
+    "What to say"
+   ]
+  ]
+ },
+ "2dd149131759dc22": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
     "common-pushback",
     "\"Moving sounds painful\""
-   ]
-  ]
- },
- "e2a2849e5f5e9464": {
-  "reply": {
-   "found": true,
-   "answer": "Yes, you can start on the Starter plan and upgrade to Growth or Scale as your needs change.",
-   "doc": "pricing-2026"
-  },
-  "sections": [
-   [
-    "pricing-2026",
-    "Hosting plans"
    ],
    [
-    "questions-to-ask",
-    "Decision"
+    "common-pushback",
+    "\"What if you go down?\""
    ],
    [
-    "data-location",
-    "Changing regions"
-   ]
-  ]
- },
- "00841cafeb9752f6": {
-  "reply": {
-   "found": true,
-   "answer": "We promise 99.99% uptime on all plans and provide service credits if outages occur.",
-   "doc": "common-pushback"
-  },
-  "sections": [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "contract-terms",
+    "Contract length"
+   ],
+   [
+    "contract-terms",
+    "Payment"
+   ],
+   [
+    "contract-terms",
+    "Trials"
+   ],
    [
     "vs-bluepeak",
     "What to say"
    ],
    [
-    "sales-faq-2024",
-    "Sales FAQ"
+    "vs-bluepeak",
+    "How we compare to Bluepeak Hosting"
    ],
    [
-    "common-pushback",
-    "\"What if you go down?\""
+    "vs-bluepeak",
+    "Where we win"
+   ],
+   [
+    "vs-bluepeak",
+    "Where they win"
    ]
   ]
  },
- "fa356a9ca58dfffb": {
+ "d2f17e6c25740b6c": {
   "reply": {
    "found": true,
-   "answer": "The process takes six weeks, so you would be live in early November.",
+   "answer": "Moves typically take 4 to 6 weeks, but we do not perform switchovers between November 10 and January 5.",
    "doc": "moving-to-northbay"
   },
   "sections": [
@@ -498,29 +1374,40 @@
     "Steps"
    ],
    [
-    "questions-to-ask",
-    "Timeline"
-   ]
-  ]
- },
- "e284c9e390c9a511": {
-  "reply": {
-   "found": true,
-   "answer": "No, backup is an add-on and is not included with any hosting plan.",
-   "doc": "backup-and-recovery"
-  },
-  "sections": [
-   [
-    "sales-faq-2024",
-    "Sales FAQ"
+    "moving-to-northbay",
+    "Moving to Northbay from another host"
    ],
    [
-    "backup-and-recovery",
-    "Backup and recovery"
+    "moving-to-northbay",
+    "Cost"
    ],
    [
-    "backup-and-recovery",
-    "Testing"
+    "moving-to-northbay",
+    "What we need from them"
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ],
+   [
+    "common-pushback",
+    "\"I've never heard of you\""
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
    ]
   ]
  }
