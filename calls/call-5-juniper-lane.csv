@@ -1,0 +1,22 @@
+line,speaker,text,show_hint,right_doc,what_the_hint_should_say
+1,Sales rep,"Hi Dana, hi Marcus. Can you both hear me okay?",no,,
+2,Customer,"Yeah, sorry, Marcus is driving so he might cut out.",no,,
+3,Sales rep,"No problem. Dana, you said things have been rough with your current host?",no,,
+4,Customer,"Rough is one word for it. We do skincare drops, so nothing happens for three weeks and then twenty thousand people show up in ten minutes and it just dies.",yes,story-pinewood-shoes|traffic-spikes,Extra servers can be running before the drop. Pinewood Shoes had the same kind of problem.
+5,Sales rep,Do you know the exact time of each drop ahead of time?,no,,
+6,Customer,"Always. Noon on a Thursday. Could we have everything already running by then, or does it only kick in once we are drowning?",yes,traffic-spikes,"Yes, scheduled ahead with 5 business days notice."
+7,Customer,"Oh, and somebody on your team told me backups come with every plan. That is still true, yeah?",yes,backup-and-recovery|pricing-2026,"No, it is an add-on. The 2024 FAQ is wrong."
+8,Sales rep,"Bear with me one second, I want to get that right.",yes,backup-and-recovery|pricing-2026,"No, it is an add-on at $0.06 per GB a month."
+9,Customer,Because the last guys charged us for it and nobody told us. Marcus was so mad.,no,,
+10,Customer,"Okay so if we are on Growth and we have, what, eight hundred gigs of backups, what am I actually paying a month?",yes,pricing-2026,"$1,800 plus $48 for backup, so $1,848."
+11,Customer,"Actually scratch that, Marcus says it is more like two terabytes. How long would it take to get all that back if something went wrong?",yes,backup-and-recovery,Over 1 TB is quoted case by case. Do not say 4 hours.
+12,Sales rep,"That one depends, so let me get you a real number instead of guessing.",no,,
+13,Customer,"Fine. We also sell through Shopify, that plugs in, right?",yes,,Not in the docs. Do not promise it.
+14,Customer,"And do not laugh, but could we start on the cheap one and just move up before a drop?",yes,traffic-spikes|pricing-2026,Starter does not add servers on its own. The docs do not cover switching plans for a few days.
+15,Sales rep,Not laughing. I will check if you can switch back and forth like that.,no,,
+16,Customer,My husband thinks we should stay where we are and stop shopping around. I kind of see his point.,yes,common-pushback,"Ask what he would change about the current host, and when the contract ends."
+17,Sales rep,That is fair. What would he need to see to feel good about it?,no,,
+18,Customer,Honestly? A number and a date. He does not care about the rest.,no,,
+19,Customer,"Wait, if we signed next week, when would we be live?",yes,moving-to-northbay,4 to 6 weeks. No switchovers from November 10 to January 5.
+20,Sales rep,Usually four to six weeks. I will send you a date and a price for him by Friday.,no,,
+21,Customer,"Perfect. Okay, Marcus is waving at me, I have to run.",no,,

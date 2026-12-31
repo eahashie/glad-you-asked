@@ -1,0 +1,15 @@
+line,speaker,text,show_hint,right_doc,what_the_hint_should_say
+1,Sales rep,Hi! You mentioned your contract is almost up?,no,,
+2,Customer,"End of March. We sell furniture online, pretty big files, lots of photos.",no,,
+3,Customer,Honestly you guys are more expensive than Bluepeak.,yes,vs-bluepeak|common-pushback,Do not discount yet. Ask about weekend support and data in Canada.
+4,Sales rep,That is probably true. What happens today if something breaks on a Saturday?,no,,
+5,Customer,We wait until Monday. It is bad.,no,,
+6,Customer,So who picks up if we call you on a weekend?,yes,support-plans,"Plus or Premier, 24/7. Basic is weekdays and email only."
+7,Customer,How long would it take to move everything?,yes,moving-to-northbay,4 to 6 weeks. Ignore the 2025 guide that says 2 to 3.
+8,Customer,And do we pay for that?,yes,moving-to-northbay,"Free on annual with 500 GB or less. Otherwise $2,500. Ask how much data they have."
+9,Sales rep,"Good question, let me look that up real quick.",yes,moving-to-northbay,"Free on annual with 500 GB or less. Otherwise $2,500."
+10,Sales rep,It depends on how much data you have. Do you know roughly?,no,,
+11,Customer,Maybe 700 gigs? It is a lot of couch photos.,no,,
+12,Customer,Did you guys have an outage this summer? I saw something online.,yes,outage-july-2026,"Yes, 47 minutes in Toronto, no data lost. Share what changed, not the customer count."
+13,Sales rep,"We did, in Toronto. Forty seven minutes, no data lost, and we changed how we roll out updates because of it.",no,,
+14,Customer,"Okay, I appreciate you just saying that. Can we try it first?",yes,contract-terms,"14-day trial of Growth, no card needed."

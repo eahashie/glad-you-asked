@@ -1,0 +1,15 @@
+line,speaker,text,show_hint,right_doc,what_the_hint_should_say
+1,Sales rep,Good to meet you both. Can you tell me what you are running today?,no,,
+2,Customer,"Two servers in a closet, basically. We sell auto parts, wholesale and online.",no,,
+3,Customer,We send a lot of data back and forth from our warehouse in Virginia. Like all day.,yes,networking,Suggest Connect. It is available in Virginia. 1 or 10 Gbps.
+4,Sales rep,A private line might make sense for that.,no,,
+5,Customer,How long does that take to put in?,yes,networking,3 to 5 weeks. A carrier has to install it.
+6,Sales rep,"Give me a second, let me check on that.",yes,networking,3 to 5 weeks. A carrier has to install it.
+7,Customer,The database is SQL Server by the way.,yes,integrations,Not supported and not planned. Say so now.
+8,Sales rep,That one is a problem. We do not support SQL Server. Would you ever move to PostgreSQL?,no,,
+9,Customer,We have talked about it. Our developer hates SQL Server anyway.,no,,
+10,Customer,We also got burned once. Somebody wiped a table and we lost a week of orders.,yes,backup-and-recovery|story-cedar-books,Backup add-on. PostgreSQL can go back to any minute in the last 7 days. Cedar Books had the same thing happen.
+11,Customer,Is that included?,yes,backup-and-recovery,"No, it is an add-on. The 2024 FAQ is wrong."
+12,Customer,What is the best deal you can do if we sign this year?,yes,contract-terms|pricing-2026,12% off for paying yearly. Do not share approval limits.
+13,Sales rep,There is 12% off if you pay for the year. Let me see what else I can do and get back to you.,no,,
+14,Customer,Fair enough. Do you do anything with green energy? My partner cares about that.,yes,,Not in the docs. Follow up.

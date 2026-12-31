@@ -1,0 +1,15 @@
+line,speaker,text,show_hint,right_doc,what_the_hint_should_say
+1,Sales rep,Thanks for joining. I saw you make scheduling software for clinics?,no,,
+2,Customer,Yep. Dentists and physio clinics mostly. About 120 of us now.,no,,
+3,Customer,Our clients keep sending us these giant security forms. Do you have a SOC 2?,yes,security-overview|story-ledgerly,"Yes, Type II from August 2026. Share after an NDA. Ledgerly had the same problem."
+4,Sales rep,"We do, and I can send the report once we sign an NDA.",no,,
+5,Customer,"Great. Some of our stuff has patient info in it. That is fine, right?",yes,security-overview,"Stop here. We do not sign BAAs, so no patient information."
+6,Sales rep,"I have to be straight with you, we do not sign BAAs, so patient information can not live with us.",no,,
+7,Customer,Oh. Is that changing any time soon?,yes,roadmap,Nothing is decided. Do not hint at a date.
+8,Sales rep,Nothing I can promise. Is there a part of your product that does not touch patient data?,no,,
+9,Customer,"The marketing site and the billing side, yeah. Does it work with Okta?",yes,integrations,"Yes, on Growth and Scale."
+10,Customer,And we run everything on Kubernetes.,yes,integrations,Scale plan only.
+11,Sales rep,"One sec, let me check which plan that comes with.",yes,integrations,Scale plan only.
+12,Customer,We are also looking at Stratus Nine.,yes,vs-stratus-nine,They sign BAAs and we do not. Be honest that they may fit better for the patient side.
+13,Sales rep,They could honestly be the better call for the patient side. Can we look at the rest together?,no,,
+14,Customer,"Sure, I respect that. Send me something I can show my boss.",no,,

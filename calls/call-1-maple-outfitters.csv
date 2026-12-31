@@ -1,0 +1,16 @@
+line,speaker,text,show_hint,right_doc,what_the_hint_should_say
+1,Sales rep,"Hey, thanks for making time. How has your week been?",no,,
+2,Customer,Busy. We are still cleaning up after the holidays.,no,,
+3,Sales rep,I bet. What made you want to talk now?,no,,
+4,Customer,Our site went down on Black Friday. Second year in a row. It was out for like two hours.,yes,story-pinewood-shoes|traffic-spikes,Ask what the two hours cost them. Pinewood Shoes had the same problem.
+5,Sales rep,Ouch. Do you know what that cost you?,no,,
+6,Customer,"Around eighty thousand, and that is just the orders we know about.",no,,
+7,Customer,"So if we get slammed again, how fast do you add more servers?",yes,traffic-spikes,About 90 seconds. For planned days they can be running ahead of time.
+8,Sales rep,"It takes about a minute and a half, and for Black Friday we can turn them on early.",no,,
+9,Customer,"Okay good. And our data has to stay in Canada, that one is not negotiable.",yes,data-location,Toronto or Montreal. Backups stay in Canada too.
+10,Customer,"We also have this really old inventory system, it is an AS/400. Would that connect?",yes,,Not in the docs. Get the version and follow up.
+11,Sales rep,I do not want to guess on that one. Can you send me the version and I will check with our team?,no,,
+12,Customer,"Yeah, I will ask our IT guy. What does this cost?",yes,pricing-2026,"Growth is $1,800 a month. Use the 2026 page, not the 2025 one."
+13,Customer,Hm. My CFO has to sign off on anything over ten thousand.,yes,questions-to-ask,Get the CFO on the next call. Ask what they will want to see.
+14,Sales rep,Makes sense. Could we bring them in next week?,no,,
+15,Customer,I can ask. Thursday might work.,no,,
