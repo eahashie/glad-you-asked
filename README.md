@@ -1,5 +1,7 @@
 # Glad You Asked
 
+**[Try the demo](https://glad-you-asked.streamlit.app)** (if it's asleep, click the button to wake it up and give it a minute)
+
 ![The side panel during a call](screenshot.png)
 
 Glad You Asked helps sales reps answer customer questions while they're still on the call.
