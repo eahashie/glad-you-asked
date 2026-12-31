@@ -1,0 +1,527 @@
+{
+ "df868cc9dfbf4f63": {
+  "reply": {
+   "found": true,
+   "answer": "A new server is ready in about 90 seconds after two consecutive checks above 70% capacity.",
+   "doc": "traffic-spikes"
+  },
+  "sections": [
+   [
+    "traffic-spikes",
+    "How it works"
+   ],
+   [
+    "traffic-spikes",
+    "How scaling works during traffic spikes"
+   ],
+   [
+    "traffic-spikes",
+    "Planned busy days"
+   ]
+  ]
+ },
+ "c2fd40c3a68b3a3e": {
+  "reply": {
+   "found": true,
+   "answer": "Please provide the name and version so I can send it to our solutions team.",
+   "doc": "integrations"
+  },
+  "sections": [
+   [
+    "integrations",
+    "Operating systems"
+   ],
+   [
+    "integrations",
+    "Containers"
+   ],
+   [
+    "integrations",
+    "Does not work with us"
+   ]
+  ]
+ },
+ "d657fd0e8e9968ab": {
+  "reply": {
+   "found": true,
+   "answer": "Moving to Northbay is free for annual contracts under 500 GB, otherwise it costs $2,500.",
+   "doc": "moving-to-northbay"
+  },
+  "sections": [
+   [
+    "questions-to-ask",
+    "Cost of the problem"
+   ],
+   [
+    "common-pushback",
+    "\"You're too expensive\""
+   ],
+   [
+    "moving-to-northbay",
+    "Cost"
+   ]
+  ]
+ },
+ "e9352e032b68cf48": {
+  "reply": {
+   "found": true,
+   "answer": "Yes, we have a SOC 2 Type II report available upon signing an NDA.",
+   "doc": "security-overview"
+  },
+  "sections": [
+   [
+    "story-ledgerly",
+    "Customer story: Ledgerly"
+   ],
+   [
+    "security-overview",
+    "Certifications"
+   ],
+   [
+    "sales-faq-2024",
+    "Sales FAQ"
+   ]
+  ]
+ },
+ "258019b601879e18": {
+  "reply": {
+   "found": true,
+   "answer": "We do not sign BAAs, so you should not store patient health information with us.",
+   "doc": "security-overview"
+  },
+  "sections": [
+   [
+    "security-overview",
+    "HIPAA"
+   ],
+   [
+    "outage-july-2026",
+    "Outage review: July 16, 2026"
+   ],
+   [
+    "data-location",
+    "Who can see it"
+   ]
+  ]
+ },
+ "b61152b99d3c9624": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "questions-to-ask",
+    "Problem"
+   ],
+   [
+    "outage-july-2026",
+    "Outage review: July 16, 2026"
+   ],
+   [
+    "contract-terms",
+    "Contract length"
+   ]
+  ]
+ },
+ "9c286fb708c0daf9": {
+  "reply": {
+   "found": true,
+   "answer": "Yes, it works with Okta for single sign-on on Growth and Scale plans.",
+   "doc": "integrations"
+  },
+  "sections": [
+   [
+    "integrations",
+    "Works with us"
+   ],
+   [
+    "integrations",
+    "Does not work with us"
+   ],
+   [
+    "traffic-spikes",
+    "How scaling works during traffic spikes"
+   ]
+  ]
+ },
+ "6de609992659775d": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "questions-to-ask",
+    "Cost of the problem"
+   ],
+   [
+    "questions-to-ask",
+    "Problem"
+   ],
+   [
+    "questions-to-ask",
+    "Setup"
+   ]
+  ]
+ },
+ "f5ab61ae3bdddc77": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "questions-to-ask",
+    "Setup"
+   ],
+   [
+    "questions-to-ask",
+    "Cost of the problem"
+   ],
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ]
+  ]
+ },
+ "40b0e12af7e50029": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "moving-to-northbay",
+    "Steps"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ]
+  ]
+ },
+ "9e3d023c3a25fd80": {
+  "reply": {
+   "found": true,
+   "answer": "Yes, there was a 47-minute network outage in Toronto in July; no data was lost.",
+   "doc": "outage-july-2026"
+  },
+  "sections": [
+   [
+    "outage-july-2026",
+    "Outage review: July 16, 2026"
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ],
+   [
+    "uptime-promise",
+    "What does not count"
+   ]
+  ]
+ },
+ "a205bbab949abdef": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "questions-to-ask",
+    "Decision"
+   ],
+   [
+    "questions-to-ask",
+    "Problem"
+   ],
+   [
+    "questions-to-ask",
+    "Setup"
+   ]
+  ]
+ },
+ "93674b8d1ed11cec": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "data-location",
+    "Regions"
+   ],
+   [
+    "data-location",
+    "Backups"
+   ]
+  ]
+ },
+ "af255bbdacd95196": {
+  "reply": {
+   "found": true,
+   "answer": "Backup is an add-on and not included with any hosting plan.",
+   "doc": "backup-and-recovery"
+  },
+  "sections": [
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "outage-july-2026",
+    "Outage review: July 16, 2026"
+   ],
+   [
+    "story-cedar-books",
+    "Customer story: Cedar Books"
+   ]
+  ]
+ },
+ "861051a1e0ea8dd5": {
+  "reply": {
+   "found": true,
+   "answer": "You can receive a 15% discount by paying for a full year up front.",
+   "doc": "pricing-2025"
+  },
+  "sections": [
+   [
+    "contract-terms",
+    "Who approves what"
+   ],
+   [
+    "pricing-2025",
+    "Discounts"
+   ],
+   [
+    "questions-to-ask",
+    "Decision"
+   ]
+  ]
+ },
+ "4f3e5d3d2c28ce78": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ],
+   [
+    "company-overview",
+    "Who we are not a good fit for"
+   ],
+   [
+    "common-pushback",
+    "\"We need to think about it\""
+   ]
+  ]
+ },
+ "2920602cb715c6a1": {
+  "reply": {
+   "found": true,
+   "answer": "Yes, you can schedule extra servers five business days in advance so they are already running.",
+   "doc": "traffic-spikes"
+  },
+  "sections": [
+   [
+    "traffic-spikes",
+    "Planned busy days"
+   ],
+   [
+    "questions-to-ask",
+    "Setup"
+   ],
+   [
+    "common-pushback",
+    "\"We already have a host\""
+   ]
+  ]
+ },
+ "9903409e2e84c9ca": {
+  "reply": {
+   "found": true,
+   "answer": "We have SOC 2 Type II certification; the latest report is from August 2026.",
+   "doc": "security-overview"
+  },
+  "sections": [
+   [
+    "security-overview",
+    "Certifications"
+   ],
+   [
+    "pricing-2026",
+    "Pricing (2026)"
+   ],
+   [
+    "sales-faq-2024",
+    "Sales FAQ"
+   ]
+  ]
+ },
+ "ffa05e20aa312dde": {
+  "reply": {
+   "found": true,
+   "answer": "The Growth plan is $1,500 plus $48 for 800 GB of backups, totaling $1,548 per month.",
+   "doc": "pricing-2026"
+  },
+  "sections": [
+   [
+    "pricing-2025",
+    "Add-ons"
+   ],
+   [
+    "pricing-2025",
+    "Hosting plans"
+   ],
+   [
+    "pricing-2026",
+    "Add-ons"
+   ]
+  ]
+ },
+ "90f43693a64139da": {
+  "reply": {
+   "found": true,
+   "answer": "Restores take up to 4 hours for 1 TB or less, with larger restores quoted case by case.",
+   "doc": "backup-and-recovery"
+  },
+  "sections": [
+   [
+    "backup-and-recovery",
+    "How long a restore takes"
+   ],
+   [
+    "company-overview",
+    "What we sell"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ]
+  ]
+ },
+ "5a00784309b9de2a": {
+  "reply": {
+   "found": false,
+   "answer": "",
+   "doc": ""
+  },
+  "sections": [
+   [
+    "company-overview",
+    "What we sell"
+   ],
+   [
+    "story-pinewood-shoes",
+    "Customer story: Pinewood Shoes"
+   ],
+   [
+    "common-pushback",
+    "\"Moving sounds painful\""
+   ]
+  ]
+ },
+ "e2a2849e5f5e9464": {
+  "reply": {
+   "found": true,
+   "answer": "Yes, you can start on the Starter plan and upgrade to Growth or Scale as your needs change.",
+   "doc": "pricing-2026"
+  },
+  "sections": [
+   [
+    "pricing-2026",
+    "Hosting plans"
+   ],
+   [
+    "questions-to-ask",
+    "Decision"
+   ],
+   [
+    "data-location",
+    "Changing regions"
+   ]
+  ]
+ },
+ "00841cafeb9752f6": {
+  "reply": {
+   "found": true,
+   "answer": "We promise 99.99% uptime on all plans and provide service credits if outages occur.",
+   "doc": "common-pushback"
+  },
+  "sections": [
+   [
+    "vs-bluepeak",
+    "What to say"
+   ],
+   [
+    "sales-faq-2024",
+    "Sales FAQ"
+   ],
+   [
+    "common-pushback",
+    "\"What if you go down?\""
+   ]
+  ]
+ },
+ "fa356a9ca58dfffb": {
+  "reply": {
+   "found": true,
+   "answer": "The process takes six weeks, so you would be live in early November.",
+   "doc": "moving-to-northbay"
+  },
+  "sections": [
+   [
+    "moving-to-northbay",
+    "Holiday freeze"
+   ],
+   [
+    "moving-to-northbay",
+    "Steps"
+   ],
+   [
+    "questions-to-ask",
+    "Timeline"
+   ]
+  ]
+ },
+ "e284c9e390c9a511": {
+  "reply": {
+   "found": true,
+   "answer": "No, backup is an add-on and is not included with any hosting plan.",
+   "doc": "backup-and-recovery"
+  },
+  "sections": [
+   [
+    "sales-faq-2024",
+    "Sales FAQ"
+   ],
+   [
+    "backup-and-recovery",
+    "Backup and recovery"
+   ],
+   [
+    "backup-and-recovery",
+    "Testing"
+   ]
+  ]
+ }
+}

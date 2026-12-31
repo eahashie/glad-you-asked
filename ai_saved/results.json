@@ -1,0 +1,27 @@
+{
+ "Version 1, word search": {
+  "right": 10,
+  "too quiet": 3,
+  "wrong": 2,
+  "points": 4,
+  "out_of": 15
+ },
+ "Version 2, prompt A": {
+  "right": 12,
+  "too quiet": 2,
+  "wrong": 1,
+  "points": 9,
+  "out_of": 15,
+  "found_doc": "9 of 10",
+  "sticks_to_docs": "8 of 8"
+ },
+ "Version 2, prompt B": {
+  "right": 12,
+  "too quiet": 3,
+  "wrong": 0,
+  "points": 12,
+  "out_of": 15,
+  "found_doc": "9 of 10",
+  "sticks_to_docs": "7 of 7"
+ }
+}
