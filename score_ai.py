@@ -14,13 +14,20 @@ from helper import HERE, Docs
 # Not the model that wrote the answers, because models go easy on themselves.
 JUDGE_MODEL = "gemini-3.5-flash"
 
+PROGRESS = SAVED / "test_progress.json"   # so a dropped connection doesn't mean starting over
+
 RIGHT, TOO_QUIET, WRONG = 1, 0, -3   # a wrong answer on a live call costs more than "I'll follow up"
 
 JUDGE = """You check answers given to a sales rep. Be strict.
 "right": true only if the answer agrees with the correct answer on every fact it states, and answers the question.
 "sticks_to_docs": true only if everything in the answer is in the documents.
 A short answer is fine. Don't reward longer ones.
-Return JSON with keys "right", "sticks_to_docs" and "why" (one short sentence)."""
+You get several answers to check, each with a number. Judge each one on its own.
+Return JSON like {"grades": [{"number": 1, "right": true, "sticks_to_docs": true, "why": "one short sentence"}]} with one entry per number."""
+
+
+def load_progress():
+    return json.loads(PROGRESS.read_text()) if PROGRESS.exists() else {"answers": {}, "grades": {}}
 
 
 def grade(points):
@@ -41,34 +48,49 @@ def score_simple(questions):
     return grade(points)
 
 
+def get_grades(client, to_check, progress):
+    """All the answers go to the judge in one message, because the free plan only allows 20 a day."""
+    message = "\n\n=====\n\n".join(f"Number {n}\n{text}" for n, text in enumerate(to_check, 1))
+    if message not in progress["grades"]:
+        reply = ask_gemini(client, JUDGE_MODEL, JUDGE, message)
+        grades = {int(g["number"]): g for g in (reply["grades"] if "grades" in reply else [reply])}
+        if set(grades) != set(range(1, len(to_check) + 1)):
+            raise ValueError("the judge skipped an answer")
+        progress["grades"][message] = [grades[n] for n in sorted(grades)]
+        PROGRESS.write_text(json.dumps(progress))
+    return progress["grades"][message]
+
+
 def score_ai(questions, client, prompt, name):
-    docs, points, rows, found_doc, sticks, answered, has_doc = AIDocs(client, prompt), [], [], 0, 0, 0, 0
-    docs.saved = {}   # ask fresh every time
-    for q in questions:
+    docs, rows, to_check = AIDocs(client, prompt), [], []
+    progress = load_progress()
+    docs.saved = progress["answers"]   # empty on a new run
+    found_doc = has_doc = 0
+    for n, q in enumerate(questions, 1):
         reply, sections = docs.write_answer(q["question"])
+        PROGRESS.write_text(json.dumps(progress))
         right = [d for d in q["right_doc"].split("|") if d]
         got_doc = bool({s["doc"] for s in sections} & set(right))
         found_doc += got_doc
         has_doc += bool(right)
         hints = docs.answer(q["question"])
-        why, stuck = "", ""
+        row = {"prompt": name, "question": q["question"], "right_answer": q["right_answer"], "ai_answer": hints[0]["ai"] if hints else "Not in the docs",
+               "found_right_doc": got_doc if right else "", "sticks_to_docs": "", "points": None, "judge_said": "", "my_check": ""}
         if not hints:
-            p = TOO_QUIET if right else RIGHT
+            row["points"] = TOO_QUIET if right else RIGHT
         elif not right:
-            p, why = WRONG, "Answered something the docs don't cover"
+            row.update(points=WRONG, judge_said="Answered something the docs don't cover")
         else:
             papers = "\n\n".join(f"{s['title']}, {s['part']} (updated {s['updated']})\n{s['text']}" for s in sections)
-            v = ask_gemini(client, JUDGE_MODEL, JUDGE,
-                           f"Question: {q['question']}\nCorrect answer: {q['right_answer']}\nAnswer to check: {hints[0]['ai']}\n\nDocuments:\n{papers}")
-            p, why, stuck = RIGHT if v.get("right") is True else WRONG, v.get("why", ""), v.get("sticks_to_docs") is True
-            answered += 1
-            sticks += stuck
-        points.append(p)
-        rows.append({"prompt": name, "question": q["question"], "right_answer": q["right_answer"], "ai_answer": hints[0]["ai"] if hints else "Not in the docs",
-                     "found_right_doc": got_doc if right else "", "sticks_to_docs": stuck, "points": p, "judge_said": why, "my_check": ""})
-        print(f"  {name}: {len(points)} of {len(questions)}", end="\r")
-    print()
-    return {**grade(points), "found_doc": f"{found_doc} of {has_doc}", "sticks_to_docs": f"{sticks} of {answered}"}, rows
+            to_check.append((row, f"Question: {q['question']}\nCorrect answer: {q['right_answer']}\nAnswer to check: {hints[0]['ai']}\n\nDocuments:\n{papers}"))
+        rows.append(row)
+        print(f"  {name}: {n} of {len(questions)}", end="\r")
+    print(f"\n  {name}: grading")
+    if to_check:
+        for (row, _), g in zip(to_check, get_grades(client, [t for _, t in to_check], progress)):
+            row.update(points=RIGHT if g.get("right") is True else WRONG, sticks_to_docs=g.get("sticks_to_docs") is True, judge_said=g.get("why", ""))
+    sticks = sum(row["sticks_to_docs"] is True for row, _ in to_check)
+    return {**grade([r["points"] for r in rows]), "found_doc": f"{found_doc} of {has_doc}", "sticks_to_docs": f"{sticks} of {len(to_check)}"}, rows
 
 
 if __name__ == "__main__":
@@ -78,10 +100,15 @@ if __name__ == "__main__":
     files = ["new_questions.csv"] + (["questions.csv"] if "--all" in sys.argv else [])
     questions = [q for f in files for q in csv.DictReader(open(HERE / "test" / f))]
     results, rows = {"Version 1, word search": score_simple(questions)}, []
-    for name, prompt in (("Version 2, prompt A", PROMPT_A), ("Version 2, prompt B", PROMPT_B)):
-        results[name], r = score_ai(questions, client, prompt, name)
-        rows += r
     SAVED.mkdir(exist_ok=True)
+    for name, prompt in (("Version 2, prompt A", PROMPT_A), ("Version 2, prompt B", PROMPT_B)):
+        try:
+            results[name], r = score_ai(questions, client, prompt, name)
+        except Exception as e:
+            if "PerDay" in str(e):
+                raise SystemExit("\nThat's the free limit for today. Your progress is saved, so run this again tomorrow and it picks up where it stopped.")
+            raise SystemExit(f"\nStopped early: {type(e).__name__}. Your progress is saved, so run this again.")
+        rows += r
     (SAVED / "results.json").write_text(json.dumps(results, indent=1))
     with open(SAVED / "results.csv", "w", newline="") as f:
         w = csv.DictWriter(f, rows[0])
@@ -89,4 +116,5 @@ if __name__ == "__main__":
         w.writerows(rows)
     for name, r in results.items():
         print(name, r)
+    PROGRESS.unlink(missing_ok=True)
     print("Now open ai_saved/results.csv and check them yourself.")

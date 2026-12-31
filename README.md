@@ -40,25 +40,27 @@ I created a fictional cloud hosting company called Northbay Cloud and gave it 24
 
 - **Version 1** matches the words in the question to the words in the docs. It's as basic as it sounds.
 
-- **Version 2** uses AI. It searches by meaning, reads the three closest sections, and writes one sentence from them. This is called RAG. I learned more about it during my master's at Georgetown and built a similar one.
+- **Version 2** uses AI. It searches by meaning, finds the sections that fit best, reads the docs they came from, and writes one sentence from them. This is called RAG. I learned more about it during my master's at Georgetown and built a similar one.
 
 ## How I tested it
 
-I asked each version 15 questions it hadn't seen. Ten were in the docs and five weren't. A right answer got 1 point, staying quiet got 0, and a wrong answer lost 3. That's harsh on purpose. One wrong price or promise can undo a few good answers, but if the app stays quiet, the worst that happens is you follow up later.
+I asked each version 15 questions it hadn't seen. Eleven were in the docs and four weren't. A right answer got 1 point, staying quiet got 0, and a wrong answer lost 3. That's harsh on purpose. One wrong price or promise can undo a few good answers, but if the app stays quiet, the worst that happens is you follow up later.
 
 |                                  | **Right** | **Stayed quiet when it had the answer** | **Wrong** | **Points** |
 |----------------------------------|-----------|-----------------------------------------|-----------|------------|
-| Version 1, word search           | 10        | 3                                       | 2         | 4          |
-| Version 2, basic instructions    | 12        | 2                                       | 1         | 9          |
-| Version 2, detailed instructions | 12        | 3                                       | 0         | 12         |
+| Version 1, word search           | 9         | 4                                       | 2         | 3          |
+| Version 2, basic instructions    | 14        | 1                                       | 0         | 14         |
+| Version 2, detailed instructions | 13        | 2                                       | 0         | 13         |
 
-If you only count right answers, the two AI versions tie at 12. I don't see it as a tie. One of them gave a wrong answer and the other one didn't, and I know which one I'd want on a call with a client.
+I expected the detailed instructions to win, and they didn't. The basic ones got one more right. I still use the detailed ones in the app, because I ran this test three times while I was fixing things and they never gave a wrong answer. The basic ones did in the first two.
 
-This is a small test with fictional questions. It's also not a perfect comparison. Version 1 only had to find the right doc, while version 2 had to write the right answer, and a second AI did that grading.
+What helped the most was changing what the AI gets to read. At first it only read a few sections, so it would find the right doc and still miss the answer. On one call, the customer asked what they'd pay a month on the Growth plan with 800 GB of backups, and it said $48. That's only the backup. It left out the $1,800 plan. Once I let it read the whole doc, it said $1,848.
 
-I read through the grades myself and they're mostly fair. A couple of answers got the full point when I'd call them half answers. When I asked if data is encrypted, it only talked about stored data and skipped data being sent.
+The wrong answer that bugs me the most came from an early run, because nothing in it was false. I asked how far back you can restore a database, and the AI said one was restored to 4 minutes before the mistake. That did happen, in a story about one customer. The actual policy is any minute in the last 7 days, and you need the backup add-on. If a rep read that answer out on a call, the client would hear a promise nobody made.
 
-The one wrong answer bugs me the most, because nothing in it was false. I asked how far back you can restore a database, and the AI said one was restored to 4 minutes before the mistake. That did happen, in a story about one customer. The actual policy is any minute in the last 7 days, and you need the backup add-on. If a rep read that answer out on a call, the client would hear a promise nobody made.
+This is a small test with fictional questions, and I kept using the same 15 while I fixed things, so the scores are probably a little generous. It's also not a perfect comparison. Version 1 only had to find the right doc, while version 2 had to write the right answer, and a second AI did that grading.
+
+I read through the grades myself and they're mostly fair. A couple of answers got the full point when I'd call them half answers. Both AI versions now get the 7 days right, but neither one mentions that you need the backup add-on. I also caught a mistake of my own. I had "do you have an office in London?" marked as not in the docs, but the docs do list the offices, so I fixed that one by hand.
 
 I also checked if it knows when to speak up. On my first four calls it caught 28 out of 28, which sounds great until you remember I used those same calls to write the rules. On a new, messier call it caught 8 out of 10.
 

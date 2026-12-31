@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from ai import SAVED, AIDocs, get_client
-from helper import HERE, Docs, after_call, handle_line, recap_email, who_to_ask, with_context
+from helper import HERE, Docs, after_call, handle_line, just_said, recap_email, who_to_ask, with_context
 from score import score_calls, score_questions
 
 st.set_page_config(page_title="Glad You Asked", page_icon=":material/call:", layout="wide")
@@ -85,7 +85,17 @@ def show_answer(hints, key):
         show_doc(h, f"{key}{n}", open_it=n == 0 and not h.get("ai"))
 
 
-def look_up(q):
+def show_miss(q, key):
+    """The AI didn't have an answer. If the word search finds a doc that's close, point to it."""
+    close = [h for h in simple.answer(q, 2) if not h["old"]][:1]
+    if close:
+        st.warning("**Not sure about this one.** This doc might have it. Check it before you say anything. It's also saved to your follow-ups.", icon=":material/help:")
+        show_doc(close[0], key, open_it=True)
+    else:
+        st.warning(f"**Not in the docs.** Don't guess. Tell them you'll check. It's saved to your follow-ups.  \nWho to ask: {who_to_ask(q, docs)}", icon=":material/search_off:")
+
+
+def look_up(q, recent=""):
     """A typed search. Keeps visitors from using up the free AI answers."""
     asked = st.session_state.setdefault("asked", set())
     source = docs
@@ -93,7 +103,7 @@ def look_up(q):
         st.caption(f"You've used your {AI_LIMIT} AI questions for this visit, so this is the word search.")
         source = simple
     asked.add(q)
-    found = source.answer(q, how_many=3)
+    found = source.answer(q, 3, recent)
     if source is ai_docs and found and not found[0].get("ai"):
         st.caption("The AI isn't available right now, so this is the word search.")
     return found
@@ -134,8 +144,9 @@ def reliability():
                 st.dataframe(table[["result", "question", "ai_answer", "right_answer", "prompt"]].rename(columns={
                     "result": "Result", "question": "Question", "ai_answer": "What the AI said", "right_answer": "Right answer", "prompt": "Version"}),
                     hide_index=True, width="stretch")
+        st.markdown("The app uses the detailed instructions. I ran this test three times while fixing things, and they never gave a wrong answer. The basic ones did in the first two.")
         with st.expander("How I scored it"):
-            st.markdown(f"10 of the questions are in the docs. The other 5 aren't, so the right answer is \"not in the docs.\"\n\n"
+            st.markdown(f"11 of the questions are in the docs. The other 4 aren't, so the right answer is \"not in the docs.\"\n\n"
                         "Right is +1, missed is 0 and wrong is -3. That gives "
                         + ", ".join(f"{names.get(k, k)} **{r['points']}**" for k, r in scores.items()) + ".\n\n"
                         "It's a small test with fictional questions. Word search only had to find the right doc. The AI had to write the right answer, and a second AI graded it.")
@@ -226,12 +237,12 @@ with live:
                     # you asked for help on a line it didn't catch
                     st.caption(f"They said: {lines[last]['text']}".replace("$", "\\$"))
                     query = with_context(lines, last)
-                    found = look_up(query)
+                    found = look_up(query, just_said(lines, last))
                     if found:
                         show_answer(found, f"clicked{last}")
                     else:
                         follow_up.add(last)
-                        st.warning(f"**Not in the docs.** Tell them you'll check. It's saved to your follow-ups.  \nWho to ask: {who_to_ask(query, docs)}", icon=":material/search_off:")
+                        show_miss(query, f"missed{last}")
                 elif not now:
                     st.markdown(":material/hearing: **Listening**")
                     st.caption("It stays quiet until the customer asks something or you get stuck.")
@@ -240,7 +251,7 @@ with live:
                         st.session_state.clicked = last
                         st.rerun()
                 elif not now["hints"]:
-                    st.warning(f"**Not in the docs.** Don't guess. Tell them you'll check. It's saved to your follow-ups.  \nWho to ask: {who_to_ask(now['query'], docs)}", icon=":material/search_off:")
+                    show_miss(now["query"], f"miss{now['line']}")
                 elif now["line"] in st.session_state.opened or (now["kind"] == "stall" and auto_open):
                     line = asked_line(now)
                     st.caption(f"They said: {lines[line]['text']}".replace("$", "\\$"))

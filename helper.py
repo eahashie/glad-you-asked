@@ -127,7 +127,7 @@ class Docs:
                               for k in ("title", "updated", "owner", "old", "internal", "body")}})
         return found
 
-    def answer(self, question, how_many=2):
+    def answer(self, question, how_many=2, recent=""):
         """Search, but come back empty if the question is about something the docs never mention."""
         return [] if self.new_topics(question) else self.search(question, how_many)
 
@@ -140,7 +140,8 @@ def with_context(lines, i):
     """'Is that included?' means nothing alone, so add what the customer said just before."""
     pieces = re.split(r"(?<=[.?!])\s+", lines[i]["text"])
     asked = [p for p in pieces if p.endswith("?")]
-    text = asked[-1] if asked else lines[i]["text"]
+    # "Honestly?" on its own says nothing, so use the whole line
+    text = asked[-1] if asked and len(asked[-1].split()) > 2 else lines[i]["text"]
     filler = {"work", "take", "time", "still", "true", "yeah", "right", "correct"}
     topic = [w for w in words(text) if w not in {stem(x) for x in EVERYDAY} | filler]
     names_something = re.search(r"\s[A-Z][a-z]+", text)  # like "Okta"
@@ -151,25 +152,30 @@ def with_context(lines, i):
     return text
 
 
+def just_said(lines, i, how_many=4):
+    """The last few lines of the call, so the AI knows what "this" and "it" mean."""
+    return "\n".join(f"{l['speaker']}: {l['text']}" for l in lines[max(0, i - how_many + 1):i + 1])
+
+
 def handle_line(lines, i, docs, shown):
     """Runs both steps for one line. `shown` is the set of doc parts already on screen."""
     line = lines[i]
     kind, reason = needs_help(line["speaker"], line["text"])
-    out = {"line": i, "kind": kind, "reason": reason, "query": "", "hints": [], "note": ""}
+    out = {"line": i, "kind": kind, "reason": reason, "query": "", "recent": "", "hints": [], "note": ""}
     if not kind:
         return out
     if kind == "stall":
         asked = [k for k in range(i) if needs_help(lines[k]["speaker"], lines[k]["text"])[0] == "search"]
         if not asked:
             return out
-        out["query"] = with_context(lines, asked[-1])
+        out["query"], out["recent"] = with_context(lines, asked[-1]), just_said(lines, asked[-1])
         was_question = "question" in needs_help(lines[asked[-1]]["speaker"], lines[asked[-1]]["text"])[1]
-        out["hints"] = (docs.answer if was_question else docs.suggest)(out["query"], how_many=3)
+        out["hints"] = docs.answer(out["query"], 3, out["recent"]) if was_question else docs.suggest(out["query"], 3)
         if not out["hints"]:
             out["note"] = "Still nothing in the docs. Tell them you'll follow up after the call."
         return out
-    out["query"] = with_context(lines, i)
-    hints = (docs.answer if "question" in reason else docs.suggest)(out["query"])
+    out["query"], out["recent"] = with_context(lines, i), just_said(lines, i)
+    hints = docs.answer(out["query"], 2, out["recent"]) if "question" in reason else docs.suggest(out["query"])
     if not hints and "question" not in reason:
         out["note"] = "Nothing useful in the docs for this"
         return out
