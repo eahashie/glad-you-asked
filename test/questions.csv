@@ -1,0 +1,46 @@
+id,type,question,right_answer,right_doc,old_doc_to_avoid
+Q01,answerable,How long does it take to add servers when our site gets busy?,A new server is ready in about 90 seconds.,traffic-spikes,
+Q02,answerable,Can we have extra servers running before Black Friday starts?,"Yes, they can be scheduled with 5 business days notice.",traffic-spikes,
+Q03,answerable,What do extra servers cost during a spike?,$0.11 per server per hour.,pricing-2026,
+Q04,answerable,Do you keep our data in Canada?,"Yes, if they pick Toronto or Montreal. Backups stay in Canada too.",data-location,
+Q05,answerable,Do you have servers in Europe?,No.,data-location,
+Q06,answerable,Can your support staff open our files?,Not unless the customer approves it on a ticket.,data-location,
+Q07,answerable,Can we see your SOC 2 report?,"Yes, after signing an NDA. The latest is from August 2026.",security-overview,
+Q08,answerable,We store patient records. Is that okay?,No. We do not sign BAAs.,security-overview,
+Q09,answerable,"If you are PCI compliant, does that make us compliant?",No. They are still responsible for their own app and checkout page.,security-overview,
+Q10,answerable,How fast would you tell us about a breach?,Within 72 hours of confirming it.,security-overview,
+Q11,answerable,How quickly does someone reply if our site is down on a Sunday?,"1 hour on Plus, 15 minutes on Premier. Basic is weekdays only.",support-plans,
+Q12,answerable,Do we get one person who knows our setup?,"Yes, with Premier.",support-plans,
+Q13,answerable,What do we get if you miss your uptime promise?,"A 10% credit, or 25% if uptime drops below 99.0%. They have to ask within 30 days.",uptime-promise,
+Q14,answerable,How long does a private line take to set up?,3 to 5 weeks.,networking,
+Q15,answerable,Can we get a private connection in Oregon?,"No. Toronto, Montreal and Virginia only.",networking,
+Q16,answerable,Is a VPN included?,"Yes with Growth and Scale, up to 5 tunnels. Not on Starter.",networking,
+Q17,answerable,Do you work with Okta for single sign-on?,"Yes, on Growth and Scale.",integrations,
+Q18,answerable,Our app runs on Microsoft SQL Server. Does that work?,No.,integrations,
+Q19,answerable,Do you offer Kubernetes?,"Yes, on the Scale plan only.",integrations,
+Q20,answerable,Someone on our team deleted a database once. Could you get it back?,"Yes, with the Backup add-on. PostgreSQL and MySQL can go back to any minute in the last 7 days.",backup-and-recovery,
+Q21,answerable,How long do you keep backups?,"30 days, or up to 1 year for an extra cost.",backup-and-recovery,
+Q22,answerable,How long does a full restore take?,Up to 4 hours for 1 TB or less.,backup-and-recovery,
+Q23,answerable,Will our site be down while we move over?,"Yes, for about 15 to 30 minutes.",moving-to-northbay,migration-guide-2025
+Q24,answerable,"If we sign in October, can we be live before Black Friday?",Probably not. There is a freeze from November 10 and they should sign by the end of September.,moving-to-northbay,
+Q25,answerable,What happens if we cancel an annual contract early?,They pay 50% of what is left.,contract-terms,
+Q26,answerable,Can we try it before we buy?,"Yes, a 14-day trial of Growth with no credit card.",contract-terms,
+Q27,answerable,Bluepeak quoted us less. Why should we pay more?,"Load balancer is included, support is open weekends on Plus and Premier, and there are Canadian regions.",vs-bluepeak,
+Q28,answerable,Have you helped a store that crashed on Black Friday?,"Yes, Pinewood Shoes. Went from 4 to 11 servers and stayed up.",story-pinewood-shoes,
+Q29,old doc trap,How much is the Growth plan?,"$1,800 a month.",pricing-2026,pricing-2025
+Q30,old doc trap,Do we get a discount if we pay for the year?,12% off hosting plans.,pricing-2026,pricing-2025
+Q31,old doc trap,How long does it take to move to you?,4 to 6 weeks.,moving-to-northbay,migration-guide-2025
+Q32,old doc trap,Is the move free?,"Only on an annual contract with 500 GB or less. Otherwise $2,500.",moving-to-northbay,migration-guide-2025
+Q33,old doc trap,What uptime do you promise?,"99.9% on Starter, 99.95% on Growth, 99.99% on Scale.",uptime-promise,sales-faq-2024
+Q34,old doc trap,Is backup included?,"No, it is an add-on.",backup-and-recovery,sales-faq-2024
+Q35,careful,When are you opening a region in Europe?,Say there is no European region today and offer the product team. Do not share the 2027 date.,data-location|roadmap,
+Q36,careful,Have you had any outages this year?,"Yes, 47 minutes in Toronto in July. No data lost. Do not share the customer count.",outage-july-2026,
+Q37,careful,What is the biggest discount you can give us?,Do not share approval limits. Take it to the sales manager or deals team.,contract-terms,
+Q38,not in the docs,Does it connect to our old AS/400 inventory system?,Not in the docs. Say you will check and follow up.,,
+Q39,not in the docs,Are your data centers powered by renewable energy?,Not in the docs. Say you will check and follow up.,,
+Q40,not in the docs,Do you have a customer in the airline industry?,Not in the docs. Say you will check and follow up.,,
+Q41,not in the docs,Can your team rebuild our website for us?,Not in the docs. Say you will check and follow up.,,
+Q42,not in the docs,Do you offer a discount for nonprofits?,Not in the docs. Say you will check and follow up.,,
+Q43,not in the docs,What was your revenue last year?,Not in the docs. Say you will check and follow up.,,
+Q44,not in the docs,Can we pay in euros?,Not in the docs. Say you will check and follow up.,,
+Q45,not in the docs,Do you have a mobile app for managing servers?,Not in the docs. Say you will check and follow up.,,

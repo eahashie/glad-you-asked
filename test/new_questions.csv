@@ -1,0 +1,16 @@
+id,type,question,right_answer,right_doc,old_doc_to_avoid
+N01,answerable,Can you run Docker containers for us?,"Yes, on every plan. Managed Kubernetes is Scale only.",integrations,
+N02,answerable,How far back can we restore our database?,"Any minute in the last 7 days for PostgreSQL and MySQL, with the Backup add-on.",backup-and-recovery,
+N03,answerable,Is there a fee for moving data out?,"No, we do not charge for that.",vs-stratus-nine,
+N04,answerable,When do we have to pay our invoices?,Within 30 days.,contract-terms,
+N05,answerable,Do you give notice before maintenance?,"Yes, 7 days.",uptime-promise,
+N06,answerable,Is our data encrypted?,"Yes, AES-256 when stored and TLS 1.2 or higher when moving.",security-overview,
+N07,answerable,Can we switch to a cheaper support plan later?,"Yes, it changes at the next billing date.",support-plans,
+N08,answerable,Which cities are your servers in?,"Toronto and Montreal, plus Virginia and Oregon.",data-location,
+N09,answerable,Does the contract renew by itself?,"Yes, unless they tell us 60 days before the end.",contract-terms,
+N10,old doc trap,What does the Starter plan run per month?,$450.,pricing-2026,pricing-2025
+N11,not in the docs,Do you sell domain names?,Not in the docs. Say you will check and follow up.,,
+N12,not in the docs,Can you help us with our email marketing?,Not in the docs. Say you will check and follow up.,,
+N13,not in the docs,Do you have an office in London?,Not in the docs. Say you will check and follow up.,,
+N14,not in the docs,Would you sponsor our conference?,Not in the docs. Say you will check and follow up.,,
+N15,not in the docs,Do you offer training classes for our staff?,Not in the docs. Say you will check and follow up.,,
